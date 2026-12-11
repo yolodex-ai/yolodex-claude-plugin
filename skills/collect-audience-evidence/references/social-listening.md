@@ -1,0 +1,9 @@
+# Find public examples and monitor topics
+
+For a one-off search, use `search_instagram`, `search_tiktok` or `search_reddit` to look through the workspace’s existing material. For a particular public post link, use `fetch_social_post`. Starting topic discovery also sets up recurring collection.
+
+For a request to set up listening, read `get_onboarding_status.socialDiscovery` and the conversation. Each platform lists its current topics and a `manageUrl` for its Monitor controls. During initial setup, keep existing topics and choose a small starter set for each unconfigured platform. Use the brand’s market, the audience’s situation and everyday phrases about their problem, desired outcome or routine. Ask for the missing brand or audience context when needed. For a later request to add a particular topic, check what is already monitored and add only the requested change.
+
+Start each chosen query with `discover_instagram` (`query`), `discover_tiktok` (`keyword`) or `discover_reddit` (`query`, using `type: "subreddit"` for a known relevant community). Each successful call starts collection and keeps the topic monitored. Leave topics the team removed or declined off the list, including after an empty result, reload or background completion. Honour a request to skip listening. Use the platform’s Monitor control when the team wants to change or remove topics. When reporting progress, distinguish starts and failures by platform. Search and inspect collected posts before reporting what people said.
+
+Open selected examples with `get_instagram_post`, `get_tiktok_post` or `get_reddit_thread`. Read the particular caption, post, transcript or comment before quoting it, and distinguish the author from a commenter. Describe video actions from available footage evidence. Keep a proposed hook or execution separate from the original wording, and identify what a creative team could borrow from the example.

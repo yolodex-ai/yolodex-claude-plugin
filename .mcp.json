@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yolodex": {
+      "type": "http",
+      "url": "https://personas.yolodex.ai/api/mcp"
+    }
+  }
+}
