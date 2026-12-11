@@ -1,7 +1,7 @@
 {
   "name": "yolodex",
   "displayName": "Yolodex",
-  "version": "1.0.81+directory.1",
+  "version": "1.0.85+directory.1",
   "description": "Creative intelligence for Meta advertising: which creative works, why it works, and what to make next.",
   "author": {
     "name": "Yolodex",
@@ -21,6 +21,7 @@
     "competitor ads"
   ],
   "metadata": {
-    "contentDigest": "sha256:6556b2ef33cda02f55bdcf8a8cac927f2a116a4b8cadc122318cf752f8e23934"
-  }
+    "contentDigest": "sha256:ca7f3791825b53fbe228fda430b10fc8229e16cf633b72e58b1b788d20e54146"
+  },
+  "license": "Apache-2.0"
 }
