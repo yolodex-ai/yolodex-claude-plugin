@@ -1,0 +1,17 @@
+# Investigating an account or cohort
+
+Use summaryOnly for a count, total, verdict split or share. Use groupBy for an aggregate by one field, matrixRow and matrixCol for a cross-tab, and a small fields selection and limit when individual ad rows matter. Filter by exact values in the returned cohort. list_parsed_name_fields gives the workspace-wide vocabulary. For a launch window distinguish first spend from first activation. With period='lifetime' the totals cover all time for those launches.
+
+For an open-ended diagnosis, read the cohort summary, then use the strongest relevant interestingGroupBys suggestion once with the same filters. The available facet values are vocabulary. Investigate a particular value when the request or an observed result gives a reason. If a filter makes ranking unavailable, say which filter would need to change. With insufficient data or no contrast, stop. A suggested split is a way to investigate an observed difference. It cannot identify its cause.
+
+To drill into a grouped row, keep every other cohort argument, remove groupBy and copy followUp.parsedFilters exactly. Corroborate a thin row (fewer than three scored ads or less than 0.5% of tagged scored spend). Use compare_ad_cohorts for two groups with confounds and uncertainty. When asked if a creative is still in testing or has moved to scaling, request campaign and adset in fields and check where it actually runs.
+
+Read the data freshness line before reporting spend or CPA. If synced data omits the end of the requested window, give the actual end and identify the missing dates. At the first score in a reply, state the percentage above or below expectation, the ratio in brackets and its window. For example, +37% against the account’s expectation at that delivery (1.37, last 90 days). For lever indices, name what was measured. Scores update nightly as purchases are attributed to click dates over the following seven days. A missing conversion score on a recent launch can mean immature evidence. Use the creative score as a leading indicator.
+
+## Reading label comparisons
+
+For one label, inspect each value’s spend per ad and share of spend, then θ, purchases per spend and reported revenue per spend. Distinguish frequency effects, attention and clicks. Compare the raw, largest-partner-excluded and matched reads within ad set, format and week, with their uncertainty. Inspect the exact recipes and the held winners and losers. The biggest spenders illustrate the value’s creative content. A level average can still hide more winners than chance. Rejudge on a later, non-overlapping window. To recommend a combination, test the two labels together, holding product line or another field fixed where appropriate. Report important level or conflicting outcomes alongside the positive and negative ones.
+
+For what is working across a group, find_what_worked finds on six weeks and checks on the latest settled fortnight unless the user specifies dates. Period KPIs are a separate read. A result that disappears with landing page held fixed may reflect the offer. Inspect the examples before describing what the ads show.
+
+The spend readings combine spend per ad with conversion performance. SCALE_WORKING means more spend and above-peer conversion. BUDGET_LOST means below-peer conversion without less spend. HEADROOM means above-peer conversion without more spend. HELD_BACK means below-peer conversion with less spend. IN_LINE means conversion has no settled direction, including when its measures disagree. Spend per ad can still be higher or lower.

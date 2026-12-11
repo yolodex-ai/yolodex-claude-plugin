@@ -1,0 +1,26 @@
+{
+  "name": "yolodex",
+  "displayName": "Yolodex",
+  "version": "1.0.81+directory.1",
+  "description": "Creative intelligence for Meta advertising: which creative works, why it works, and what to make next.",
+  "author": {
+    "name": "Yolodex",
+    "email": "support@yolodex.ai",
+    "url": "https://www.yolodex.ai"
+  },
+  "homepage": "https://www.yolodex.ai",
+  "documentationUrl": "https://personas.yolodex.ai/docs/mcp",
+  "privacyPolicyUrl": "https://personas.yolodex.ai/privacy",
+  "termsOfServiceUrl": "https://personas.yolodex.ai/terms",
+  "keywords": [
+    "meta ads",
+    "creative strategy",
+    "ad creative",
+    "dtc",
+    "creative briefs",
+    "competitor ads"
+  ],
+  "metadata": {
+    "contentDigest": "sha256:6556b2ef33cda02f55bdcf8a8cac927f2a116a4b8cadc122318cf752f8e23934"
+  }
+}
