@@ -1,6 +1,6 @@
 ---
 name: what-to-make-next
-description: Use this skill to decide what to make next from what worked — the next round or this week's batch of concepts, angles, personas or formats, the learnings to take into it, what to double down on, iterate, try fresh or stop, a performance or sprint review that ends in what to brief, untapped angles and personas, starting a sprint with a confirmed cohort, and a plan or test matrix for the next briefs. Writing the briefs themselves is write-brief's job.
+description: Use when the team asks you to recommend or plan what to make next from what worked — the next round or this week's batch of concepts, angles, personas or formats, the learnings to take into it, what to double down on, iterate, try fresh or stop, a performance or sprint review that ends in what to brief, untapped angles and personas, starting a sprint with a confirmed cohort, and a plan or test matrix for the next briefs. For options the team supplies, use this skill only when asked to evaluate them, recommend a choice or plan the work. Writing the briefs themselves is write-brief's job.
 ---
 
 # Deciding what to make next — a recommendation list, not a performance report

@@ -14,6 +14,6 @@ Use the ads, reviews and creator references in your Yolodex workspace to decide 
 - “Look at recent customer reviews. What language could we use for hooks, and which reviews support it?”
 - “Use this concept, our template and the creator’s references to write a production brief and save it to our workspace.”
 
-The plugin includes the Yolodex workspace connector and 13 skills covering ad performance, creative planning, competitor tracking, integrations, audience research, personas, creators, briefs, hooks, brand copy and evidence presentation. The brief-writing agent can handle a whole brief in Cowork, Claude Code and chat with the unified Claude experience.
+The plugin includes the Yolodex workspace connector and 12 skills covering ad performance, creative planning, competitor tracking, integrations, audience research, personas, creators, briefs, hooks, evidence grouping and brand copy. The brief-writing agent can handle a whole brief in Cowork, Claude Code and chat with the unified Claude experience.
 
 The connector uses your Yolodex sign-in to access the workspaces you belong to. For help with setup or access, contact [Yolodex support](mailto:support@yolodex.ai). [Privacy policy](https://personas.yolodex.ai/privacy) · [Terms of service](https://personas.yolodex.ai/terms)
