@@ -6,28 +6,56 @@ description: Use this skill to read how the account's ads performed — the best
 # Reading performance — what worked beat its neighbours, then did it again
 
 ## Which question it is
-Each question has its read. Decide which the ask is, then read for it.
-- **The best, top or winning ads, ads to copy, a brief's performance references:** the test below, which find_top_performers runs.
-- **What is working and what isn't in a group of ads** (a section of the account such as the creators' pages or the brand page, a persona, a product): find_what_worked, which reads every label the ads carry at once; leave its dates out unless the person names a window, so the same question gets the same evidence.
-- **Which values of one label work** (hooks, angles, personas, formats, offers, landing pages, the team's naming tags, footage features), and **which kinds of ads get spend and how efficiently:** compare_dimension_values.
-- **One ad or a set the person names:** get_own_ad_details, and creative_performance through run_sql for its figures beside its neighbours.
-- **How a period, a campaign or a launch did:** get_performance for totals and trend, with its data freshness line. Totals pooled across ad sets say where spend sits, never whether it is efficient; a launch read says how a creative started, not whether it worked.
-- **Why a creative worked:** a comparison, never an isolated winner's hook or format: similar creatives with and without the feature, both read beside their neighbours with enough purchases to judge; when either side is unreadable, underfunded or confounded, the driver stays unresolved and is stated as a test idea.
+Decide which read the ask needs.
+- **Best, top or winning ads, ads to copy, a brief's performance references:** the test below (find_top_performers).
+- **What is working in a group of ads** (creators' pages, brand page, a persona, a product): find_what_worked, which reads every label at once. Leave its dates out unless the person names a window, so the same question gets the same evidence.
+- **Which values of a label work,** or **which kinds of ads get spend and how efficiently:** compare_dimension_values. Labels include hooks, angles, personas, formats, offers, landing pages, naming tags and footage features.
+- **One ad, or a named set:** get_own_ad_details, plus creative_performance through run_sql for figures beside neighbours.
+- **Groups you sort yourself** (by the problem a hook opens on, a theme, any split no label holds): read the ads' ids and hooks, bucket them, then get each group's figures from get_performance with `adGroups`, not from a SQL aggregate.
+- **A period, campaign or launch:** get_performance for totals and trend, with its data freshness line. Pooled totals show where spend sits, not efficiency. A launch read shows how a creative started, not whether it worked.
+- **Why a creative worked:** compare similar creatives with and without the feature, never a lone winner's hook or format. Read both sides beside neighbours with enough purchases. If either side is unreadable, underfunded or confounded, the driver is unresolved: state it as a test idea.
 
 ## Read once, in one step
-In one step, all together: the read for the question, scoped to what the person names (an ad account, product, persona, the team's own tags via list_parsed_name_values, dates only when named), and anything else the answer will cite that doesn't depend on it, such as creative_performance through run_sql for the ads it names. For a question about why a winner won, find its other cuts with find_similar_ads and compare the relevant groups with compare_ads_side_by_side. Open a winner's details (get_own_ad_details) only to say what it shows or says.
+Read together:
+- the read for the question, scoped to what the person names (account, product, persona, team tags via list_parsed_name_values; dates only when named);
+- anything else the answer cites that doesn’t depend on it (creative_performance for the ads it names).
+
+For why a winner won, find its other cuts with find_similar_ads and compare groups with compare_ads_side_by_side. Open get_own_ad_details only to say what an ad shows or says.
 
 ## The test of what worked
-- A creative WORKED, and is an example editors copy, when it beat the ads beside it and then did it again: more purchases than the other ads in its own ad set, format and week got at their rate, with the frequency each ad was served at taken out (θ: purchases against the frequency-matched expectation, so an ad cheap only because it is shown again and again to a few warm people is not a winner), by more than the luck expected at its size, and the same on a later window it was not found on. That is the test find_top_performers runs: use it for best, top or winning ads and ads to copy, and take the ones that did it on both windows; one window makes a candidate. Spend is not the test: a held winner on modest spend counts, and a big spender that never beat its neighbours is not one to copy.
-- A request for "best-performing", "top-performing", "winners", ads to copy or a brief's performance references is that test, never a leaderboard sorted by CPA, ROAS or a ratio. An explicitly per-ad leaderboard still filters to ads with enough spend to judge, stated from the account's spend, before it sorts; rerun a tiny-spend result instead of publishing it with a caveat. Below about 20 purchases each, two creatives are too close to call. Ordinary "show me all ads" lookups and total spend/share calculations still include all ads.
-- Only creatives the test can judge (enough purchases expected beside their neighbours) support a claim that an ad, angle, hook or format performs, including the reasons given for a brief. Low-spend ads and competitor/library ads may supply clearly labelled creative inspiration or language, never performance proof; a cheap CPA, high ROAS, score, attention metric or semantic match on low spend cannot establish a winner.
-- Which kinds of ads get spend, and how efficiently they spend it, is a question of its own, not the test of what worked: the scoreboard's spend read for a label's values, and creative_performance for one creative's spend, purchases and CPA beside creatives advertising the same offer strength in the same weeks. High spend shows delivery, not efficiency or causation.
-- Judge a creative across its deployments without counting pooled totals more than once. A historical winner may no longer run: creative_performance's lifetime_vs_neighbours reads its whole life beside its neighbours, and find_top_performers scoped to its ad ids finds it on its earlier weeks and re-judges it on the ones after.
+**A creative WORKED, and is one editors copy, when it beat the ads beside it, then did it again.**
+- θ: more purchases than other ads in its ad set, format and week got at their rate. Serving frequency is taken out: purchases against the frequency-matched expectation. An ad cheap only because it is shown repeatedly to a few warm people is not a winner.
+- By more than luck at its size, and again on a later window it wasn't found on.
+- find_top_performers runs this test. Take ads that held on both windows; one window is a candidate.
+- Spend is not the test. A held winner on modest spend counts; a big spender that never beat its neighbours doesn't.
+
+**"Best" is the test, never a leaderboard** sorted by CPA, ROAS or a ratio. That covers "best-performing", "top-performing", "winners", ads to copy and a brief's performance references.
+- An explicit per-ad leaderboard first filters to ads with enough spend to judge, with the floor stated from the account's spend.
+- Rerun a tiny-spend result rather than publish it with a caveat.
+- Below about 20 purchases each, two creatives are too close to call.
+- "Show me all ads" lookups and total spend or share sums include all ads.
+
+**Only creatives the test can judge** (enough purchases expected beside neighbours) **support a performance claim,** a brief's reasons included. Low-spend and competitor or library ads appear only as clearly labelled inspiration or language, never proof. On low spend, no CPA, ROAS, score, attention metric or semantic match makes a winner.
+
+**Spend efficiency is a separate question.** Use the scoreboard's spend read for a label's values. For one creative, use creative_performance for spend, purchases and CPA beside creatives with the same offer strength in the same weeks. High spend shows delivery, not efficiency or cause.
+
+**Judge a creative across its deployments,** counting pooled totals once.
+- A past winner that no longer runs: creative_performance’s lifetime_vs_neighbours reads its whole life.
+- find_top_performers scoped to its ad ids finds it on early weeks and re-judges it on later ones.
 
 ## What the answer states
-- The answer to the question asked first, then what backs it: each performance anchor with its spend, outcome and dates, several anchors kept easy to compare, and which held on both windows and which are candidates.
-- Every creative ratio with the two figures it divides: θ beside its neighbours as lifetime_neighbour_purchases against lifetime_neighbour_expected_purchases (30 against 20 expected is 1.50), the account and offer-peer ratios as lifetime_mature_purchases against lifetime_expected_purchases or lifetime_offer_peer_expected_purchases. The neighbour purchases count only the days compared with neighbours and go with lifetime_neighbour_amount_spent: never give them as the creative's lifetime purchases or divide its lifetime spend by them.
-- When no relevant creative held, say so and treat the idea as an unproven hypothesis; never lower the bar to fill an answer or imply performance is proven.
-- When your research informs a production brief, give the team the selection evidence and performance figures in the reply that presents the brief.
+- The answer first. Then each performance anchor with spend, outcome and dates, easy to compare, marked held on both windows or candidate.
+- Each figure with its window, each amount with its currency.
+- An own-ad row is one deployment. For a creative run as several ads, use its pooled creative* figures and name its other ads.
+- Hand-sorted groups: when get_performance returns a breakdown block for them, paste it as their table and type no other table of their figures.
+- Semantic matches are examples. Count a label across the account only from a full count (run_sql).
+- Every ratio with the two figures it divides:
+  - θ: lifetime_neighbour_purchases against lifetime_neighbour_expected_purchases (30 against 20 is 1.50).
+  - Account: lifetime_mature_purchases against lifetime_expected_purchases.
+  - Offer-peer: lifetime_mature_purchases against lifetime_offer_peer_expected_purchases.
+- Thumbstop and hook rate are one figure: 3-second video plays ÷ impressions over video ads, weighted by impressions (get_performance's summary gives it). Give that one number for an average, not per-ad means or medians beside it.
+- Neighbour purchases cover only the compared days and go with lifetime_neighbour_amount_spent. Never present them as lifetime purchases or divide lifetime spend by them.
+- If nothing relevant held, say so and treat the idea as an unproven hypothesis. Never lower the bar or imply proof.
+- Research behind a production brief: give the selection evidence and figures in the reply presenting the brief.
 
 For an account or cohort diagnosis, scores, grouped drill-downs or a label scoreboard, read references/diagnose-performance.md.

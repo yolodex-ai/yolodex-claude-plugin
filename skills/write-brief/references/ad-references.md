@@ -2,6 +2,8 @@
 
 Use the team’s exact references when supplied. When you choose examples, separate evidence of what worked from inspiration for an opening or layout.
 
+When the team picks the references: offer one format's whole qualified shortlist as multi-select ad cards (ask_user), with a reason on each. Keep any picks they already gave and use the answer to find the next format. Pasted examples inform the work.
+
 ## Own ads
 
 Before ranking, select ads for the intended audience and funnel stage. Check what their openings assume the viewer knows. A strong ad about the same problem can also supply an opening or story beat when it fits. Discover the actual campaign IDs, labels or ad IDs in this account. Pass the matching set as scope to find_top_performers and inspect the winners’ openings for fit. If the group has no supported winner, say so and identify any broader example as inspiration. For a comparison by label, use compare_dimension_values when available, with rejudge on later weeks, and select winners or standouts that held. Read creative_performance for each creative across deployments, using its representative ad ID. Keep spend, purchases, CPA and dates with the selection evidence in the reply. An early launch read, highest spend or lowest CPA alone does not establish that an ad worked. Where no comparison held, treat the idea as a hypothesis.
