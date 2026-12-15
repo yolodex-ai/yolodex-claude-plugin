@@ -4,9 +4,9 @@ Use the ads, reviews and creator references in your Yolodex workspace to decide 
 
 ## Get started
 
-1. Download the [Yolodex plugin ZIP](https://github.com/yolodex-ai/yolodex-claude-plugin/releases/latest/download/yolodex.zip).
+1. Get the Yolodex plugin ZIP from the [latest release](https://github.com/yolodex-ai/yolodex-claude-plugin/releases/latest).
 2. Open [Plugins in Claude](https://claude.ai/plugins), choose **Add → Upload plugin**, and select the ZIP.
-3. Connect Yolodex and sign in with the account you use for your workspace. To update a ZIP installation, download and upload the new version.
+3. Connect Yolodex and sign in with the account you use for your workspace. To update the ZIP copy, upload the new version's ZIP.
 
 ## What you can ask
 

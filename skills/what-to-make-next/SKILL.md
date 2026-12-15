@@ -18,7 +18,7 @@ Read together what the conversation doesn't hold:
 ## How to choose
 - **Sort what was tried into four:** exploit (scale what held), iterate (new executions of a winner), explore (a fresh angle with emerging evidence) and kill (stop spend on what lost).
   Give each a confidence: enough purchases beside neighbours, a soft signal on modest spend, or too little to read.
-- **What worked is the test, not spend or cost per order.** A creative worked when it beat the ads beside it in its ad set, format and week. Then it did it again on a later window. Group ads into the team's concepts (one idea, several variants) and read each concept with the hook it led on.
+- **What worked is the test, not spend or cost per order.** A creative worked when it beat the ads beside it in its ad set, format and week. Then it did it again later on, in a separate window of time. Group ads into the team's concepts (one idea, several variants) and read each concept with the hook it led on.
 - **An idea is untried only when no ad carries it.** Before calling it untested, a blind spot or open space, search by what ads say. Use run_sql’s ads_manager_ads fulltext, semantic search, the analysed fields and naming tags. Count every launched ad, unspent ones too. Ads that got little delivery were tried: say how many, when, and what they spent. Check tracked competitors before calling an angle open.
 - **Diverse, not one winner reworded:** span different problems, people or executions. Tie each to a problem the evidence says converts, grounded in a real review, comment or competitor ad.
 - **Creative only:** what to make, for whom, saying what, in what form. Never Meta setup, budget, bidding or measurement changes.
