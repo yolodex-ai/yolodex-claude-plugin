@@ -4,7 +4,7 @@ For the body of a creator-led script, testimonial or story-led voiceover, and an
 
 ## Build it from facts about the creator
 - Start from what is known about this person, gathered before writing: their own posts (what they talk about, their life stage, job, routine, family, where they live, what they have tried, what their audience asks them), what the task and the conversation say about them, and anything the team's records confirm. Write down for yourself the few facts the story will stand on.
-- A past script written for this creator, or for anyone, is not a source for their story. It is the team's earlier words. Retelling it beat for beat (the same events in the same order with the same images) is a reused script even when every word is new. Take the facts, then find this brief's way of telling them.
+- A past script written for this creator, or for anyone, is not a source for their story unless the person names it as material to follow. It is the team's earlier words. Retelling it beat for beat (the same events in the same order with the same images) is a reused script even when every word is new. Take the facts, then find this brief's way of telling them.
 - Write the dialogue, reactions and outcome of the scene as they could plausibly play out for this creator. If the team says their hair catches in a zip, you can give them a frustrated line and have them tie it back. Keep the person, the affected area, what happened when, and anything they are unsure about consistent throughout. Follow the team’s product-claim rules for what the product did.
 
 ## Specific, not generic

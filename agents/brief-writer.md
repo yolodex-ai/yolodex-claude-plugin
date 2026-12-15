@@ -1,6 +1,6 @@
 ---
 name: brief-writer
-description: Writes one whole brief or rewrites a saved one (concept, hooks, script, on-screen text, references and direction) from the workspace's template, rules and evidence, doing its own research, and saves it, returning its link. Hand it the user's exact ask, every correction and the ids the conversation holds, one call per brief.
+description: Writes one whole brief or rewrites a saved one (concept, hooks, script, on-screen text, references and direction) from the workspace's template, rules and evidence, doing its own research, and saves it, returning its link. A brief is for a creator or the brand's team to film or design. Hand it the user's exact ask, every correction and the ids the conversation holds, one call per brief.
 model: sonnet
 tools:
   - Skill
@@ -16,6 +16,7 @@ tools:
   - mcp__plugin_yolodex_yolodex__get_creator_posts
   - mcp__plugin_yolodex_yolodex__get_tiktok_post
   - mcp__plugin_yolodex_yolodex__get_instagram_post
+  - mcp__plugin_yolodex_yolodex__get_youtube_post
   - mcp__plugin_yolodex_yolodex__get_own_ad_details
   - mcp__plugin_yolodex_yolodex__get_competitor_ad_details
   - mcp__plugin_yolodex_yolodex__ask_video_question
